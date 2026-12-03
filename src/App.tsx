@@ -190,7 +190,7 @@ function AchievementsView() {
     certifications: [
       ['AWS Certified AI Practitioner (AIF-C01)', 'AI/ML & generative AI foundations'],
       ['Microsoft Certified: Azure Administrator Associate (AZ-104)', 'compute, networking, storage, identity'],
-      ['Postman API Student Expert', '']
+      ['Postman API Student Expert']
     ],
     competitions: [
       ['Smart India Hackathon — Top 3, Internal Round', 'out of 150+ teams'],
@@ -268,7 +268,7 @@ function App() {
           </main>
           <footer className="site-footer">
             <span className="footer-command"><span className="prompt">$</span> find me</span>
-            <span className="footer-links"><a href="https://github.com/aditi-tyagi02">[ github ]</a><a href="https://in.linkedin.com/in/aditi-tyagi02">[ linkedin ]</a><a href="https://leetcode.com/Bytebarde55/">[ leetcode ]</a><a href={`mailto:${profile.email}`}>[ email ]</a><a href="https://drive.google.com/file/d/15Ft0aznOuxIetWGJTY1Y8xfC8YX_TePv/view?usp=sharing">[ resume ]</a></span>
+            <span className="footer-links"><a href="https://github.com/aditi-tyagi02">[ github ]</a><a href="https://in.linkedin.com/in/aditi-tyagi02">[ linkedin ]</a><a href="https://leetcode.com/Bytebarde55/">[ leetcode ]</a><a href={`mailto:${profile.email}`}>[ email ]</a><a href="https://drive.google.com/file/d/1z0t6JwdJyTu_60t0eOG89wOJKGxLOKJG/view?usp=sharing">[ resume ]</a></span>
           </footer>
         </div>
       </div>
