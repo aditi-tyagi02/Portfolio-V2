@@ -190,7 +190,7 @@ function AchievementsView() {
     certifications: [
       ['AWS Certified AI Practitioner (AIF-C01)', 'AI/ML & generative AI foundations'],
       ['Microsoft Certified: Azure Administrator Associate (AZ-104)', 'compute, networking, storage, identity'],
-      ['Postman API Student Expert']
+      ['Postman API Student Expert', 'RestAPI, API Designing and Testing']
     ],
     competitions: [
       ['Smart India Hackathon — Top 3, Internal Round', 'out of 150+ teams'],
